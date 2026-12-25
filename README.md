@@ -1,8 +1,5 @@
 # DeepSeek Free API (own implementation)
 
-`sums001/Deepseek-API`의 **코드는 전혀 사용하지 않았습니다.** 아이디어(웹 채팅 세션
-캡처 → 내부 API + PoW)만 참고해 새로 구현했습니다.
-
 **Guide / ガイド / 指南：** [한국어](GUIDE.md) · [English](GUIDE.en.md) · [日本語](GUIDE.ja.md) · [简体中文](GUIDE.zh-CN.md) · [繁體中文](GUIDE.zh-TW.md)
 
 ## 검증된 동작
