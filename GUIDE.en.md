@@ -2,9 +2,7 @@
 
 > This is an **unofficial** way to use the free web chat (`chat.deepseek.com`) as
 > an API, not the official paid API (`platform.deepseek.com`).
-> This guide is based on the `deepseek-free-api` project, implemented from
-> scratch using only the idea (capture a web-chat session, then call the
-> internal API) — no code from `sums001/Deepseek-API` was used.
+> This guide is based on the `deepseek-free-api` project.
 
 ## 1. How it works
 

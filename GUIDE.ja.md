@@ -2,8 +2,7 @@
 
 > DeepSeek の公式 API（`platform.deepseek.com`、有料）ではなく、**無料のウェブ
 > チャット（`chat.deepseek.com`）を内部 API として呼び出す**非公式の方法です。
-> このガイドは `sums001/Deepseek-API` のコードを一切使わず、アイデアだけを
-> 参考に自前で実装した `deepseek-free-api` プロジェクトに基づいて作成しました。
+> このガイドは `deepseek-free-api` プロジェクトに基づいて作成しました。
 
 ## 1. 仕組み — どう動くのか
 

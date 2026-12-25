@@ -2,8 +2,7 @@
 
 > 這是將**免費網頁聊天（`chat.deepseek.com`）當作 API 使用**的非官方方法，
 > 而不是官方付費 API（`platform.deepseek.com`）。
-> 本指南基於自研的 `deepseek-free-api` 專案編寫，**完全沒有使用
-> `sums001/Deepseek-API` 的程式碼**，僅借鑑其思路（擷取網頁聊天會話 → 呼叫內部 API）。
+> 本指南基於自研的 `deepseek-free-api` 專案編寫。
 
 ## 1. 工作原理
 

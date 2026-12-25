@@ -2,8 +2,7 @@
 
 > DeepSeek의 공식 API(`platform.deepseek.com`, 유료)가 아니라, **무료 웹 채팅
 > (`chat.deepseek.com`)을 내부 API로 호출**하는 비공식 방식입니다.
-> 이 가이드는 `sums001/Deepseek-API` 저장소의 코드를 전혀 사용하지 않고,
-> 아이디어만 참고해 직접 구현한 `deepseek-free-api` 프로젝트 기준으로 작성했습니다.
+> 이 가이드는 `deepseek-free-api` 프로젝트 기준으로 작성했습니다.
 
 ## 1. 개요 — 어떻게 동작하나
 

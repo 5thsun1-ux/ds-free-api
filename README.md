@@ -1,4 +1,4 @@
-# DeepSeek Free API (own implementation)
+# DeepSeek Free API
 
 **Guide / ガイド / 指南：** [한국어](GUIDE.md) · [English](GUIDE.en.md) · [日本語](GUIDE.ja.md) · [简体中文](GUIDE.zh-CN.md) · [繁體中文](GUIDE.zh-TW.md)
 
